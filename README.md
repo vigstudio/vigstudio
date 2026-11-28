@@ -73,7 +73,7 @@ Welcome to my page! </br> I'm Nghĩa, Fullstack developer from <img src="https:/
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Epic tặng Flotsam đến 23h 12/11: Có giữ game không?](https://nghiane.com/epic-tang-flotsam-den-12-11)
+- [Epic từng tặng Flotsam đến 23h 12/11: Có giữ game không?](https://nghiane.com/epic-tang-flotsam-den-12-11)
 - [GitHub nhận ACCESSIBILITY.md: Viết gì cho hữu ích?](https://nghiane.com/github-accessibility-md-viet-gi)
 - [CSS content và screen reader: Đừng để nhãn chỉ nằm ở ::before](https://nghiane.com/css-content-screen-reader-text-pseudo-element)
 - [PAYDAY 3 từng miễn phí đến 0h 10/11: Save có giữ?](https://nghiane.com/payday-3-choi-mien-phi-den-0h-10-11)
