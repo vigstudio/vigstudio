@@ -73,9 +73,9 @@ Welcome to my page! </br> I'm Nghĩa, Fullstack developer from <img src="https:/
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Laravel 13.40: strict input trả default hay cast sai?](https://nghiane.com/laravel-13-40-strict-input-tra-default)
 - [Epic từng tặng Flotsam đến 23h 12/11: Có giữ game không?](https://nghiane.com/epic-tang-flotsam-den-12-11)
 - [GitHub nhận ACCESSIBILITY.md: Viết gì cho hữu ích?](https://nghiane.com/github-accessibility-md-viet-gi)
 - [CSS content và screen reader: Đừng để nhãn chỉ nằm ở ::before](https://nghiane.com/css-content-screen-reader-text-pseudo-element)
 - [PAYDAY 3 từng miễn phí đến 0h 10/11: Save có giữ?](https://nghiane.com/payday-3-choi-mien-phi-den-0h-10-11)
-- [GitHub App token dài 520 ký tự: Kiểm gì trước 30/11?](https://nghiane.com/github-app-token-520-ky-tu-truoc-30-11)
 <!-- BLOG-POST-LIST:END -->
