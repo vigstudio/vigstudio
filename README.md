@@ -73,9 +73,9 @@ Welcome to my page! </br> I'm Nghĩa, Fullstack developer from <img src="https:/
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Dependabot sắp tắt alert repo 1 năm không hoạt động](https://nghiane.com/dependabot-tat-alert-repo-khong-hoat-dong-mot-nam)
 - [PS Plus Game Catalog tháng 11: Chọn game nào từ 17/11?](https://nghiane.com/ps-plus-game-catalog-thang-11-chon-game-tu-17-11)
 - [IL-2 chơi miễn phí tới 1h 17/11: Cần joystick không?](https://nghiane.com/il-2-choi-mien-phi-den-1h-17-11-can-joystick)
 - [GitHub Actions dừng ARM32 ngày 8/12: CI nào bị ảnh hưởng?](https://nghiane.com/github-actions-arm32-ngung-ho-tro-8-12)
 - [Laravel 13.42: Uri::origin&lpar;&rpar; so origin gọn hơn?](https://nghiane.com/laravel-13-42-uri-origin-so-sanh-origin)
-- [Epic tặng Knightica đến 23h 19/11: Có giữ game?](https://nghiane.com/epic-tang-knightica-den-19-11)
 <!-- BLOG-POST-LIST:END -->
