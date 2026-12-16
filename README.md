@@ -73,9 +73,9 @@ Welcome to my page! </br> I'm Nghĩa, Fullstack developer from <img src="https:/
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [GTA VI ra mắt: Cần trống bao nhiêu, mua bản nào?](https://nghiane.com/gta-vi-ra-mat-dung-luong-mua-ban-nao)
 - [Laravel 13.43: #[RetryFor] khác retryUntil&lpar;&rpar; ở đâu?](https://nghiane.com/laravel-13-43-retryfor-khac-retryuntil)
 - [Roadside Research trên Game Pass: Nên chơi solo hay co-op?](https://nghiane.com/roadside-research-game-pass-solo-hay-co-op)
 - [Laravel AI 1.4.1: catch&lpar;&rpar; có chạy khi BroadcastAgent lỗi?](https://nghiane.com/laravel-ai-1-4-1-catch-broadcastagent-loi)
 - [Form upload ảnh: Nhắc alt text sao cho đúng ATAG?](https://nghiane.com/form-upload-anh-nhac-alt-text-theo-atag)
-- [Laravel Schedule Catchup: Replay task bị lỡ có an toàn?](https://nghiane.com/laravel-schedule-catchup-replay-task-bi-lo)
 <!-- BLOG-POST-LIST:END -->
