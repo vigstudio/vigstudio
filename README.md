@@ -73,9 +73,9 @@ Welcome to my page! </br> I'm Nghĩa, Fullstack developer from <img src="https:/
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Laravel 13.44: FormRequest model&lpar;&rpar; khác find&lpar;&rpar; ở đâu?](https://nghiane.com/laravel-13-44-formrequest-model-khac-find)
 - [Stepper nhiều bước: aria-current=&quot;step&quot; đặt ở đâu?](https://nghiane.com/stepper-nhieu-buoc-aria-current-step)
 - [PHP 8.6 clamp&lpar;&rpar;: Chặn biên mà không đổi kiểu?](https://nghiane.com/php-86-clamp-chan-bien-khong-doi-kieu)
 - [Epic tặng Mark of the Deep đến 23h 26/11: Có giữ game?](https://nghiane.com/epic-tang-mark-of-the-deep-den-26-11)
 - [GTA VI ra mắt: Cần trống bao nhiêu, mua bản nào?](https://nghiane.com/gta-vi-ra-mat-dung-luong-mua-ban-nao)
-- [Laravel 13.43: #[RetryFor] khác retryUntil&lpar;&rpar; ở đâu?](https://nghiane.com/laravel-13-43-retryfor-khac-retryuntil)
 <!-- BLOG-POST-LIST:END -->
